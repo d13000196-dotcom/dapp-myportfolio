@@ -1818,6 +1818,7 @@ const spotifyPlayer=document.getElementById("spotifyPlayer");
 const playlistUrl=document.getElementById("playlistUrl");
 const musicStatus=document.getElementById("musicStatus");
 
+
 function getSpotifyEmbed(url){
  try{
   const parsed=new URL(url);
@@ -1838,6 +1839,7 @@ function getSpotifyEmbed(url){
    parts[0]+"/"+encodeURIComponent(parts[1])+"?theme=0";
  }catch(error){
   return null;
+ }
 }
 
 document.getElementById("changePlaylist").addEventListener("click",()=>{
