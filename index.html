@@ -1005,10 +1005,11 @@ footer b{font-size:19px;font-weight:900;color:white}
 <!-- THREE.JS -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js" defer></script>
 <script>
+document.addEventListener("DOMContentLoaded",()=>{
+
 /* ==========================================
    1. LOADING SCREEN
 ========================================== */
-
 const loader=document.getElementById("loader");
 const loadNumber=document.getElementById("loadNumber");
 const loadBar=document.getElementById("loadBar");
@@ -2022,6 +2023,8 @@ if("IntersectionObserver" in window){
   element.classList.add("visible");
  });
 }
+
+});
 </script>
 
 </body>
