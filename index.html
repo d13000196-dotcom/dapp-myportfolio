@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -6,222 +5,464 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080b16">
 <meta name="description" content="Portfolio Daffa Andhika Praja — Junior Developer, web experiments, and digital projects.">
-<title>DappakDev — Daffa Andhika Praja</title>
+<title>DappakDev — DAFFA ANDHIKA PRAJA</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
-:root{--bg:#070a13;--panel:rgba(255,255,255,.065);--panel2:rgba(255,255,255,.095);--line:rgba(255,255,255,.13);--text:#f5f7ff;--muted:#a1a9bd;--blue:#7aa7ff;--cyan:#74e0e7;--violet:#b59aff;--radius:25px;--shadow:0 24px 70px #0007}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:100px}body{background:radial-gradient(ellipse at 15% 8%,#14244a 0,transparent 35%),radial-gradient(ellipse at 88% 40%,#211743 0,transparent 32%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;overflow-x:hidden;line-height:1.6}button,input,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{color:inherit}::selection{background:#8cb6ff55}
-#stars{position:fixed;inset:0;z-index:-2;pointer-events:none}.ambient{position:fixed;width:360px;height:360px;border-radius:50%;filter:blur(100px);opacity:.2;pointer-events:none;z-index:-1}.ambient.a{background:#367bff;top:12%;left:-180px}.ambient.b{background:#8d55dc;right:-190px;top:55%}
-.container{width:min(1120px,calc(100% - 40px));margin:auto}.glass{background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035));border:1px solid var(--line);box-shadow:var(--shadow),inset 0 1px 0 #ffffff18;backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%)}
-.nav{position:fixed;z-index:50;top:14px;left:50%;transform:translateX(-50%);width:min(960px,calc(100% - 28px));height:66px;border-radius:22px;padding:0 18px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 21px "Space Grotesk";letter-spacing:-1px}.brand span{color:var(--blue)}.navlinks{display:flex;gap:22px;color:#c5ccdc;font-size:13px}.navlinks a:hover{color:white}.nav-actions{display:flex;gap:8px}.icon-btn{width:38px;height:38px;border:1px solid var(--line);border-radius:13px;background:#ffffff0c;display:grid;place-items:center;cursor:pointer}.icon-btn svg{width:18px;height:18px}
-.hero{padding:112px 0 55px;text-align:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid #9bbaff44;border-radius:999px;background:#6b9fff12;color:#c5d8ff;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.pulse{width:7px;height:7px;border-radius:50%;background:#72e7bb;box-shadow:0 0 14px #72e7bb}
-.hang-stage{width:320px;height:570px;margin:20px auto 0;position:relative;perspective:1400px;overflow:visible;touch-action:pan-y}.strap-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:1}.hang{position:absolute;top:168px;left:50%;width:280px;transform:translateX(-50%);transform-origin:50% 0;z-index:3;touch-action:none;cursor:grab;will-change:transform}.hang:active{cursor:grabbing}.clip{position:absolute;top:-31px;left:50%;transform:translateX(-50%);width:56px;height:27px;border-radius:7px;background:linear-gradient(#f4f5f7,#7c8492 48%,#d8dce3);border:2px solid #69717d;box-shadow:0 5px 12px #0009;z-index:4}.ring{position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:23px;height:30px;border:4px solid #b8c0cd;border-radius:50%;z-index:4;box-shadow:0 2px 5px #000}
-.card-scene{width:280px;height:410px;perspective:1500px}.idcard{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.2,.8,.2,1)}.idcard.flipped{transform:rotateY(180deg)}.face{position:absolute;inset:0;backface-visibility:hidden;overflow:hidden;border:6px solid #111722;border-radius:17px;box-shadow:0 26px 55px #0009}.face.back{transform:rotateY(180deg)}.paper{position:absolute;inset:0;padding:11px;background-color:#e9e2d0;color:#102346;background-image:repeating-linear-gradient(0deg,transparent 0 13px,#243b580c 13px 14px),repeating-linear-gradient(90deg,transparent 0 13px,#243b580c 13px 14px)}.hole{height:14px;width:62px;border-radius:12px;background:#080b12;margin:auto;box-shadow:inset 0 2px 5px #000}.card-top{display:flex;justify-content:space-between;align-items:center;margin-top:9px;gap:6px}.junior{background:#102346;color:#fff;font-size:11px;font-weight:800;letter-spacing:1px;padding:7px 11px}.school-mini{background:#f5f0e4;border:1px solid #b8b09f;padding:4px 6px;text-align:center;line-height:1.2}.school-mini b{display:block;font-size:10px}.school-mini small{font-size:8px;font-weight:800}.dev-word{text-align:center;font:900 40px/1 "Space Grotesk";letter-spacing:-2px;margin:13px 0 10px}.portrait{height:225px;position:relative;overflow:hidden;border:2px solid #142b4d;background:#17375e}.portrait img{width:100%;height:100%;object-fit:contain;object-position:center}.vertical{position:absolute;right:5px;top:8px;bottom:8px;writing-mode:vertical-rl;background:#eee8d8;color:#102346;font-size:9px;font-weight:900;padding:5px}.nameplate{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);max-width:94%;white-space:nowrap;background:#f1ead9;color:#101827;padding:6px 8px;font-size:9px;font-weight:900;z-index:2}.card-foot{position:absolute;bottom:0;left:0;right:0;background:#102346;color:white;display:flex;justify-content:space-between;align-items:center;padding:8px 12px}.card-foot b{font:700 18px "Space Grotesk"}.card-foot small{font-size:9px;text-align:right}.back-paper{background-color:#e9e2d0}.scan{background:#102346;color:#fff;font-size:14px;font-weight:900;padding:8px}.qr-wrap{background:#172b4a;color:#fff;margin:16px 12px 0;padding:12px;text-align:center}.qr-wrap strong{font-size:16px;line-height:1.1}.qr-wrap small{display:block;font-size:11px}.qr-wrap img{display:block;width:158px;height:158px;background:#fff;padding:6px;margin:10px auto 0}.back-name{margin:12px 18px 0;background:#102346;color:white;text-align:center;padding:9px}.back-name b{display:block;font-size:11px}.back-name small{font-size:9px}
-h1,h2,h3,.section-title{font-family:"Space Grotesk",sans-serif}h1{font-size:clamp(42px,7vw,70px);line-height:1.02;letter-spacing:-3px;margin:0 0 12px}h1 span{background:linear-gradient(100deg,#a8c8ff,#78e4e5 55%,#c3a6ff);-webkit-background-clip:text;color:transparent}.typing{color:#a9c7ff;font-size:18px;font-weight:700;min-height:30px}.hero-copy{max-width:690px;margin:18px auto;color:var(--muted);font-size:15px}.hint{font-size:11px;color:#778198;margin:8px 0 18px}
-.section{padding:66px 0}.section-head{margin-bottom:22px}.kicker{color:var(--cyan);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.section-title{font-size:clamp(29px,4vw,42px);line-height:1.15;margin-top:5px;letter-spacing:-1.4px}.section-desc{color:var(--muted);max-width:650px;margin-top:9px;font-size:14px}
-.about-grid{display:grid;grid-template-columns:280px 1fr;gap:25px;align-items:center}.about-photo{width:100%;height:340px;object-fit:cover;object-position:top;border-radius:22px;border:1px solid var(--line)}.about-copy{padding:28px;border-radius:var(--radius)}.about-copy h3{font-size:25px;margin-bottom:10px}.about-copy p{color:var(--muted);font-size:14px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}.chip{font-size:11px;color:#c9d9ff;padding:6px 10px;border-radius:999px;background:#8bb5ff15;border:1px solid #8bb5ff30}
-.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.edu-card,.stat-card,.project-card,.music-card,.comment-card,.contact-card,.portfolio-card{border-radius:var(--radius);padding:22px}.edu-row{display:flex;align-items:center;gap:16px}.school-logo{width:62px;height:62px;border-radius:17px;background:#fff;object-fit:contain;padding:5px;flex-shrink:0}.edu-card h3{font-size:17px}.edu-card p,.muted{color:var(--muted);font-size:13px}.edu-card .year{color:#a9c7ff;font-size:12px;font-weight:700;margin-top:5px}.stat-card{display:flex;justify-content:space-between;align-items:center}.stat-card small{color:var(--muted);letter-spacing:.15em;font-weight:700}.stat-card strong{font:700 48px "Space Grotesk";color:#b7d1ff}.stat-icon{width:46px;height:46px;border-radius:14px;background:#8bb5ff18;display:grid;place-items:center;color:#9fc1ff;font-size:22px}
-.project-card{transition:transform .25s,border-color .25s}.project-card:hover,.portfolio-card:hover{transform:translateY(-4px);border-color:#a9c7ff55}.project-icon{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#8bb5ff2d,#b99bff22);display:grid;place-items:center;color:#b8d1ff;font-size:22px}.project-card h3{font-size:19px;margin:15px 0 7px}.project-card p{color:var(--muted);font-size:13px}.text-link{display:inline-flex;align-items:center;gap:7px;color:#a9c7ff;font-size:13px;font-weight:700;margin-top:14px}
-.music-card{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px;align-items:center}.music-card h2{font-size:35px;line-height:1.1}.music-card h2 span{color:#83c5ff}.music-card p{color:var(--muted);font-size:13px;margin-top:12px}.spotify{width:100%;height:352px;border:0;border-radius:17px}
-.tabs{display:flex;gap:8px;padding:6px;border-radius:16px;width:max-content;max-width:100%;margin:18px 0}.tab{border:0;background:transparent;color:#aab4c8;padding:11px 18px;border-radius:12px;font-weight:700;cursor:pointer}.tab.active{background:linear-gradient(110deg,#467bd5,#6b61b8);color:#fff;box-shadow:0 8px 25px #436dc544}.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.portfolio-card{padding:0;overflow:hidden;transition:transform .25s}.portfolio-art{height:150px;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#7caaff3b,transparent 55%),linear-gradient(135deg,#182a4c,#17152b);border-bottom:1px solid var(--line)}.portfolio-art span{font:700 42px "Space Grotesk";letter-spacing:-3px;color:#c5d9ff;text-shadow:0 0 30px #75aaff77}.portfolio-body{padding:20px}.portfolio-body h3{font-size:18px}.portfolio-body p{font-size:13px;color:var(--muted);margin-top:7px}.tech-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.tech-item{border-radius:17px;padding:16px 10px;text-align:center;background:#ffffff08;border:1px solid var(--line)}.tech-item img{width:35px;height:35px;object-fit:contain;margin-bottom:8px}.tech-item b{display:block;font-size:12px}
-.comment-card h2{font-size:30px}.comment-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.count{border:1px solid #8bb5ff44;background:#8bb5ff14;color:#b9d1ff;padding:4px 11px;border-radius:999px;font-size:12px}.comment-list{margin-top:20px}.comment{display:flex;gap:12px;padding:15px;border:1px solid #ffffff12;background:#ffffff06;border-radius:17px;margin-top:11px}.avatar{width:43px;height:43px;border-radius:50%;object-fit:cover;background:#263550;flex-shrink:0}.comment-main{min-width:0;flex:1}.comment-name{font-size:13px;font-weight:700}.owner-badge{font-size:10px;color:#c9b4ff;background:#a77cff20;padding:3px 7px;border-radius:99px;margin-left:5px}.comment-time{font-size:10px;color:#8d9ab1;display:block;margin:2px 0 6px}.comment-text{font-size:13px;color:#d8deeb;overflow-wrap:anywhere;white-space:pre-wrap}.reply{margin:11px 0 0 12px;padding:12px;border-left:2px solid #9e8bff;background:#a88cff0c;border-radius:0 12px 12px 0}.reply b{font-size:12px;color:#d2c5ff}.reply p{font-size:12px;color:#d7d3e5;margin-top:4px;white-space:pre-wrap}.comment-form{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}.field{margin-top:11px}.field label{display:block;font-size:12px;color:#c5ccdc;margin-bottom:6px}.field input,.field textarea{width:100%;border:1px solid var(--line);background:#ffffff09;color:white;padding:13px 14px;border-radius:13px;outline:none}.field input:focus,.field textarea:focus{border-color:#8bb5ff99;box-shadow:0 0 0 3px #8bb5ff17}.field textarea{min-height:95px;resize:vertical}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn{border:0;border-radius:13px;padding:13px 18px;background:linear-gradient(110deg,#477edb,#7661bf);color:#fff;font-weight:700;cursor:pointer;box-shadow:0 8px 24px #4569bc33}.btn:disabled{opacity:.55;cursor:wait}.btn.secondary{background:#ffffff10;border:1px solid var(--line);box-shadow:none}.form-note{font-size:11px;color:#8490a6;margin-top:9px}.status{font-size:12px;margin-top:10px;color:#9ed9c2}.status.error{color:#ffaaa9}.reply-tools{display:none;margin-top:10px}.owner-mode .reply-tools{display:block}.reply-tools textarea{width:100%;min-height:65px;background:#ffffff09;color:#fff;border:1px solid var(--line);border-radius:11px;padding:10px}.reply-tools button{margin-top:7px}
-.contact-card h2{font-size:31px;color:#b8d1ff}.contact-card>p{color:var(--muted);font-size:13px;margin:5px 0 18px}.contact-links{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:23px}.contact-link{display:flex;gap:12px;align-items:center;padding:13px;border:1px solid var(--line);border-radius:14px;background:#ffffff07}.contact-link .symbol{width:36px;height:36px;border-radius:11px;background:#8bb5ff16;display:grid;place-items:center;color:#c0d5ff;font-size:16px}.contact-link b{font-size:12px;display:block}.contact-link small{font-size:10px;color:var(--muted)}footer{text-align:center;color:#758098;padding:35px 0 45px;font-size:11px}footer b{font:700 18px "Space Grotesk";color:white}
-.mobile-menu{display:none;position:fixed;z-index:49;top:88px;left:14px;right:14px;padding:15px;border-radius:20px}.mobile-menu a{display:block;padding:10px;color:#dce5f7;font-size:14px}.reveal{opacity:0;transform:translateY(22px);transition:.65s ease}.reveal.visible{opacity:1;transform:none}
-@media(max-width:760px){.navlinks{display:none}.mobile-menu.open{display:block}.about-grid,.music-card{grid-template-columns:1fr}.about-photo{width:min(280px,100%);height:320px;margin:auto}.grid-2,.portfolio-grid{grid-template-columns:1fr}.tech-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.music-card h2{font-size:30px}.spotify{height:330px}.section{padding:48px 0}.hero{padding-top:105px}.form-row{grid-template-columns:1fr}}
-@media(max-width:380px){.container{width:calc(100% - 28px)}.hang-stage{transform:scale(.9);transform-origin:top center;margin-bottom:-55px}.tech-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-links{grid-template-columns:1fr}.tab{padding:10px 13px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+:root{--bg:#070a13;--panel:rgba(255,255,255,.065);--line:rgba(255,255,255,.13);--text:#f5f7ff;--muted:#a1a9bd;--blue:#7aa7ff;--cyan:#74e0e7;--violet:#b59aff;--radius:25px;--shadow:0 24px 70px #0007}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{min-height:100vh;background:radial-gradient(ellipse at 15% 8%,#14244a 0,transparent 35%),radial-gradient(ellipse at 88% 40%,#211743 0,transparent 32%),var(--bg);color:var(--text);font-family:"Roboto",sans-serif;overflow-x:hidden;line-height:1.6}
+body.loading{overflow:hidden}
+button,input,textarea{font:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+button{color:inherit}
+::selection{background:#8cb6ff55}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.ambient{position:fixed;width:360px;height:360px;border-radius:50%;filter:blur(100px);opacity:.2;pointer-events:none;z-index:0}
+.ambient.a{background:#367bff;top:12%;left:-180px}.ambient.b{background:#8d55dc;right:-190px;top:55%}
+.container{width:min(1120px,calc(100% - 40px));margin:auto}
+.glass{background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035));border:1px solid var(--line);box-shadow:var(--shadow),inset 0 1px 0 #ffffff18;backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%)}
+#loader{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 40%,#17284c 0,transparent 48%),#070a13;transition:opacity .65s ease,visibility .65s ease}
+#loader.done{opacity:0;visibility:hidden;pointer-events:none}
+.loader-inner{width:min(330px,calc(100% - 50px));text-align:center}
+.loader-brand{font-size:29px;font-weight:900;letter-spacing:-1.5px}
+.loader-brand span{color:var(--blue)}
+.loader-caption{color:var(--muted);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-top:9px}
+.loader-track{height:5px;border-radius:99px;background:#ffffff16;overflow:hidden;margin-top:25px}
+.loader-fill{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--violet));border-radius:99px;box-shadow:0 0 18px #7aa7ff88;transition:width .12s linear}
+.loader-percent{font-size:13px;color:#c9d9ff;font-weight:700;margin-top:11px;font-variant-numeric:tabular-nums}
+#site{position:relative;z-index:1;opacity:0;transition:opacity .7s ease}
+#site.ready{opacity:1}
+.nav{position:fixed;z-index:50;top:14px;left:50%;transform:translateX(-50%);width:min(960px,calc(100% - 28px));height:66px;border-radius:22px;padding:0 18px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:21px;font-weight:900;letter-spacing:-1px}.brand span{color:var(--blue)}
+.navlinks{display:flex;gap:22px;color:#c5ccdc;font-size:13px}.navlinks a{transition:color .2s}.navlinks a:hover,.navlinks a.active{color:white}
+.nav-actions{display:flex;gap:8px}
+.icon-btn{width:38px;height:38px;border:1px solid var(--line);border-radius:13px;background:#ffffff0c;display:grid;place-items:center;cursor:pointer}
+.icon-btn svg{width:18px;height:18px}
+.hero{padding:112px 0 55px;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid #9bbaff44;border-radius:999px;background:#6b9fff12;color:#c5d8ff;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.pulse{width:7px;height:7px;border-radius:50%;background:#72e7bb;box-shadow:0 0 14px #72e7bb}
+.hang-stage{width:320px;height:570px;margin:20px auto 0;position:relative;perspective:1400px;overflow:visible;touch-action:pan-y}
+.strap-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:1}
+.hang{position:absolute;top:168px;left:50%;width:280px;transform:translateX(-50%);transform-origin:50% 0;z-index:3;touch-action:none;cursor:grab;will-change:transform}
+.hang:active{cursor:grabbing}
+@keyframes cardDrop{0%{opacity:0;transform:translateY(-220px) rotate(-9deg) scale(.88)}58%{opacity:1;transform:translateY(18px) rotate(4deg) scale(1.035)}76%{transform:translateY(-8px) rotate(-2deg) scale(.99)}100%{opacity:1;transform:translateY(0) rotate(0) scale(1)}}
+.clip{position:absolute;top:-31px;left:50%;transform:translateX(-50%);width:56px;height:27px;border-radius:7px;background:linear-gradient(#f4f5f7,#7c8492 48%,#d8dce3);border:2px solid #69717d;box-shadow:0 5px 12px #0009;z-index:4}
+.ring{position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:23px;height:30px;border:4px solid #b8c0cd;border-radius:50%;z-index:4;box-shadow:0 2px 5px #000}
+.card-scene{width:280px;height:410px;perspective:1500px;transform-origin:50% 0;animation:cardDrop 1.15s cubic-bezier(.18,.82,.25,1.12) both;animation-delay:.12s}
+.idcard{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.2,.8,.2,1)}
+.idcard.flipped{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;overflow:hidden;border:6px solid #111722;border-radius:17px;box-shadow:0 26px 55px #0009}
+.face.back{transform:rotateY(180deg)}
+.paper{position:absolute;inset:0;padding:11px;background-color:#e9e2d0;color:#102346;background-image:repeating-linear-gradient(0deg,transparent 0 13px,#243b580c 13px 14px),repeating-linear-gradient(90deg,transparent 0 13px,#243b580c 13px 14px)}
+.hole{height:14px;width:62px;border-radius:12px;background:#080b12;margin:auto;box-shadow:inset 0 2px 5px #000}
+.card-top{display:flex;justify-content:space-between;align-items:center;margin-top:9px;gap:6px}
+.junior{background:#102346;color:#fff;font-size:11px;font-weight:800;letter-spacing:1px;padding:7px 11px}
+.school-mini{background:#f5f0e4;border:1px solid #b8b09f;padding:4px 6px;text-align:center;line-height:1.2}
+.school-mini b{display:block;font-size:10px}.school-mini small{font-size:8px;font-weight:800}
+.dev-word{text-align:center;font-size:40px;line-height:1;font-weight:900;letter-spacing:-2px;margin:13px 0 10px}
+.portrait{height:225px;position:relative;overflow:hidden;border:2px solid #142b4d;background:#17375e}
+.portrait img{width:100%;height:100%;object-fit:contain;object-position:center}
+.vertical{position:absolute;right:5px;top:8px;bottom:8px;writing-mode:vertical-rl;background:#eee8d8;color:#102346;font-size:9px;font-weight:900;padding:5px}
+.nameplate{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);max-width:94%;white-space:nowrap;background:#f1ead9;color:#101827;padding:6px 8px;font-size:9px;font-weight:900;z-index:2}
+.card-foot{position:absolute;bottom:0;left:0;right:0;background:#102346;color:white;display:flex;justify-content:space-between;align-items:center;padding:8px 12px}
+.card-foot b{font-size:18px;font-weight:800}.card-foot small{font-size:9px;text-align:right}
+.back-paper{background-color:#e9e2d0}.scan{background:#102346;color:#fff;font-size:14px;font-weight:900;padding:8px}
+.qr-wrap{background:#172b4a;color:#fff;margin:16px 12px 0;padding:12px;text-align:center}
+.qr-wrap strong{font-size:16px;line-height:1.1}.qr-wrap small{display:block;font-size:11px}
+.qr-wrap img{display:block;width:158px;height:158px;background:#fff;padding:6px;margin:10px auto 0}
+.back-name{margin:12px 18px 0;background:#102346;color:white;text-align:center;padding:9px}
+.back-name b{display:block;font-size:11px}.back-name small{font-size:9px}
+h1,h2,h3,.section-title{font-weight:800}
+h1{font-size:clamp(42px,7vw,70px);line-height:1.02;letter-spacing:-3px;margin:0 0 12px}
+h1 span{background:linear-gradient(100deg,#a8c8ff,#78e4e5 55%,#c3a6ff);-webkit-background-clip:text;color:transparent}
+.typing{color:#a9c7ff;font-size:18px;font-weight:700;min-height:30px}
+.hero-copy{max-width:690px;margin:18px auto;color:var(--muted);font-size:15px}
+.hint{font-size:11px;color:#778198;margin:8px 0 18px}
+.section{padding:66px 0}
+.section-head{margin-bottom:22px}
+.kicker{color:var(--cyan);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.section-title{font-size:clamp(29px,4vw,42px);line-height:1.15;margin-top:5px;letter-spacing:-1.4px}
+.section-desc{color:var(--muted);max-width:650px;margin-top:9px;font-size:14px}
+.about-grid{display:grid;grid-template-columns:280px 1fr;gap:25px;align-items:center}
+.about-photo{width:100%;height:340px;object-fit:cover;object-position:top;border-radius:22px;border:1px solid var(--line)}
+.about-copy{padding:28px;border-radius:var(--radius)}
+.about-copy h3{font-size:25px;margin-bottom:10px}.about-copy p{color:var(--muted);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
+.chip{font-size:11px;color:#c9d9ff;padding:6px 10px;border-radius:999px;background:#8bb5ff15;border:1px solid #8bb5ff30}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.edu-card,.stat-card,.project-card,.music-card,.comment-card,.contact-card,.portfolio-card{border-radius:var(--radius);padding:22px}
+.edu-row{display:flex;align-items:center;gap:16px}
+.school-logo{width:62px;height:62px;border-radius:17px;background:#fff;object-fit:contain;padding:5px;flex-shrink:0}
+.edu-card h3{font-size:17px}.edu-card p,.muted{color:var(--muted);font-size:13px}
+.edu-card .year{color:#a9c7ff;font-size:12px;font-weight:700;margin-top:5px}
+.stat-card{display:flex;justify-content:space-between;align-items:center}
+.stat-card small{color:var(--muted);letter-spacing:.15em;font-weight:700}
+.stat-card strong{font-size:48px;font-weight:800;color:#b7d1ff}
+.stat-icon{width:46px;height:46px;border-radius:14px;background:#8bb5ff18;display:grid;place-items:center;color:#9fc1ff;font-size:22px}
+.project-card,.portfolio-card{transition:transform .25s,border-color .25s}
+.project-card:hover,.portfolio-card:hover{transform:translateY(-4px);border-color:#a9c7ff55}
+.project-icon{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#8bb5ff2d,#b99bff22);display:grid;place-items:center;color:#b8d1ff;font-size:22px}
+.project-card h3{font-size:19px;margin:15px 0 7px}.project-card p{color:var(--muted);font-size:13px}
+.text-link{display:inline-flex;align-items:center;gap:7px;color:#a9c7ff;font-size:13px;font-weight:700;margin-top:14px}
+.music-card{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;padding:26px}
+.music-card h2{font-size:clamp(30px,4vw,38px);line-height:1.1}.music-card h2 span{color:#83c5ff}
+.music-card p{color:var(--muted);font-size:13px;margin-top:12px}
+.spotify{display:block;width:100%;height:380px;border:0;border-radius:17px;background:#121212}.music-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.spotify-link{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:999px;border:1px solid #1ed76066;background:#1ed76014;color:#b8ffd0;font-size:13px;font-weight:700}.music-note{color:var(--muted);font-size:12px}.tabs{display:flex;gap:10px;padding:7px;border-radius:18px;width:min(100%,440px);margin:20px auto 24px}.tab{flex:1;display:flex;align-items:center;justify-content:center;gap:9px;min-height:48px;border:1px solid transparent;background:transparent;color:#aab4c8;padding:10px 15px;border-radius:13px;font-weight:700;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}.tab svg{width:19px;height:19px;flex-shrink:0}.tab:hover{color:#fff;background:#ffffff0a}.tab.active{background:linear-gradient(110deg,#467bd5,#6b61b8);border-color:#ffffff20;color:#fff;box-shadow:0 8px 25px #436dc544}.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.portfolio-card{padding:0;overflow:hidden;min-width:0}.portfolio-art{height:170px;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#7caaff3b,transparent 55%),linear-gradient(135deg,#182a4c,#17152b);border-bottom:1px solid var(--line)}.portfolio-art span{font-size:clamp(30px,5vw,42px);font-weight:800;letter-spacing:-2px;color:#c5d9ff;text-shadow:0 0 30px #75aaff77}.portfolio-body{padding:20px}.portfolio-body h3{font-size:18px}.portfolio-body p{font-size:13px;color:var(--muted);margin-top:7px}.tech-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.tech-item{border-radius:17px;padding:17px 10px;text-align:center;background:#ffffff08;border:1px solid var(--line);transition:transform .2s,border-color .2s,background .2s}.tech-item:hover{transform:translateY(-3px);border-color:#9bbaff66;background:#ffffff0d}.tech-item img{width:36px;height:36px;object-fit:contain;margin-bottom:8px}.tech-item b{display:block;font-size:12px}#stack[hidden],#works[hidden],[hidden]{display:none!important}
+.tabs{display:flex;gap:8px;padding:6px;border-radius:16px;width:max-content;max-width:100%;margin:18px 0}
+.tab{border:0;background:transparent;color:#aab4c8;padding:11px 18px;border-radius:12px;font-weight:700;cursor:pointer}
+.tab.active{background:linear-gradient(110deg,#467bd5,#6b61b8);color:#fff;box-shadow:0 8px 25px #436dc544}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.portfolio-card{padding:0;overflow:hidden}
+.portfolio-art{height:150px;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#7caaff3b,transparent 55%),linear-gradient(135deg,#182a4c,#17152b);border-bottom:1px solid var(--line)}
+.portfolio-art span{font-size:42px;font-weight:800;letter-spacing:-3px;color:#c5d9ff;text-shadow:0 0 30px #75aaff77}
+.portfolio-body{padding:20px}.portfolio-body h3{font-size:18px}
+.portfolio-body p{font-size:13px;color:var(--muted);margin-top:7px}
+.tech-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tech-item{border-radius:17px;padding:16px 10px;text-align:center;background:#ffffff08;border:1px solid var(--line)}
+.tech-item img{width:35px;height:35px;object-fit:contain;margin-bottom:8px}
+.tech-item b{display:block;font-size:12px}
+.comment-card h2{font-size:30px}
+.comment-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.count{border:1px solid #8bb5ff44;background:#8bb5ff14;color:#b9d1ff;padding:4px 11px;border-radius:999px;font-size:12px;white-space:nowrap}
+.comment-list{margin-top:20px}
+.comment{display:flex;gap:12px;padding:15px;border:1px solid #ffffff12;background:#ffffff06;border-radius:17px;margin-top:11px}
+.avatar{width:43px;height:43px;border-radius:50%;background:#263550;flex-shrink:0;display:grid;place-items:center;font-weight:800;color:#c9dcff}
+.comment-main{min-width:0;flex:1}
+.comment-name{font-size:13px;font-weight:700}
+.comment-time{font-size:10px;color:#8d9ab1;display:block;margin:2px 0 6px}
+.comment-text{font-size:13px;color:#d8deeb;overflow-wrap:anywhere;white-space:pre-wrap}
+.comment-form{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.field{margin-top:11px}
+.field label{display:block;font-size:12px;color:#c5ccdc;margin-bottom:6px}
+.field input,.field textarea{width:100%;border:1px solid var(--line);background:#ffffff09;color:white;padding:13px 14px;border-radius:13px;outline:none}
+.field input:focus,.field textarea:focus{border-color:#8bb5ff99;box-shadow:0 0 0 3px #8bb5ff17}
+.field textarea{min-height:95px;resize:vertical}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btn{border:0;border-radius:13px;padding:13px 18px;background:linear-gradient(110deg,#477edb,#7661bf);color:#fff;font-weight:700;cursor:pointer;box-shadow:0 8px 24px #4569bc33;margin-top:14px}
+.btn:disabled{opacity:.55;cursor:wait}
+.form-note{font-size:11px;color:#8490a6;margin-top:9px}
+.status{font-size:12px;margin-top:10px;color:#9ed9c2}.status.error{color:#ffaaa9}
+.contact-card h2{font-size:31px;color:#b8d1ff}
+.contact-card>p{color:var(--muted);font-size:13px;margin:5px 0 18px}
+.contact-links{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:23px}
+.contact-link{display:flex;gap:12px;align-items:center;padding:13px;border:1px solid var(--line);border-radius:14px;background:#ffffff07;transition:transform .2s,border-color .2s,background .2s}
+.contact-link:hover{transform:translateY(-3px);border-color:#9bbaff66;background:#ffffff0d}
+.contact-link .symbol{width:38px;height:38px;border-radius:11px;background:#8bb5ff16;display:grid;place-items:center;color:#c0d5ff;flex-shrink:0}
+.contact-link .symbol svg{width:20px;height:20px;display:block}
+.contact-link b{font-size:12px;display:block}.contact-link small{font-size:10px;color:var(--muted)}
+footer{text-align:center;color:#758098;padding:35px 0 45px;font-size:11px}
+footer b{font-size:18px;font-weight:800;color:white}
+.mobile-menu{display:none;position:fixed;z-index:49;top:88px;left:14px;right:14px;padding:15px;border-radius:20px}
+.mobile-menu a{display:block;padding:10px;color:#dce5f7;font-size:14px}
+.mobile-menu.open{display:block}
+.reveal{opacity:0;transform:translateY(25px) scale(.99);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:translateY(0) scale(1)}
+/* Portfolio tabs: hidden panel must not be overridden by grid display. */
+#stack[hidden],#works[hidden],[hidden]{display:none!important}
+.tabs{display:flex;gap:10px;padding:7px;border-radius:18px;width:min(100%,440px);margin:20px auto 24px}
+.tab{flex:1;display:flex;align-items:center;justify-content:center;gap:9px;min-height:48px;border:1px solid transparent;background:transparent;color:#aab4c8;padding:10px 15px;border-radius:13px;font-weight:700;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.tab svg{width:19px;height:19px;flex-shrink:0}
+.tab:hover{color:#fff;background:#ffffff0a}
+.tab.active{background:linear-gradient(110deg,#467bd5,#6b61b8);border-color:#ffffff20;color:#fff;box-shadow:0 8px 25px #436dc544}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.portfolio-card{padding:0;overflow:hidden;min-width:0}
+.portfolio-art{height:170px}
+.tech-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.tech-item{transition:transform .2s,border-color .2s,background .2s}
+.tech-item:hover{transform:translateY(-3px);border-color:#9bbaff66;background:#ffffff0d}
+.music-card{display:grid;grid-template-columns:1fr;gap:20px;padding:26px}
+.music-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.spotify-link{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:999px;border:1px solid #1ed76066;background:#1ed76014;color:#b8ffd0;font-size:13px;font-weight:700}
+.music-note{color:var(--muted);font-size:12px}
+@media(max-width:760px){
+ .navlinks{display:none}.about-grid,.music-card{grid-template-columns:1fr}
+ .about-photo{width:min(280px,100%);height:320px;margin:auto}
+ .grid-2,.portfolio-grid{grid-template-columns:1fr}
+ .tech-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .music-card h2{font-size:30px}.spotify{height:330px}
+ .section{padding:48px 0}.hero{padding-top:105px}.form-row{grid-template-columns:1fr}
+}
+@media(max-width:380px){
+ .container{width:calc(100% - 28px)}
+ .hang-stage{transform:scale(.9);transform-origin:top center;margin-bottom:-55px}
+ .tech-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .contact-links{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
+/* ===== DAPPAKDEV VISUAL UPDATE: ROBOTO + LIQUID GLASS ===== */
+:root{
+ --bg:#070a13;--panel:rgba(20,29,49,.48);--line:rgba(194,214,255,.17);
+ --text:#f5f8ff;--muted:#a8b3c8;--blue:#8db5ff;--cyan:#7ce7ed;--violet:#c0a6ff;
+ --radius:26px;--shadow:0 24px 70px rgba(0,0,0,.34);
+}
+html,body,button,input,textarea,select,*{font-family:"Roboto",Arial,sans-serif!important}
+body{background:radial-gradient(ellipse at 12% 5%,rgba(48,103,202,.24),transparent 34%),radial-gradient(ellipse at 90% 38%,rgba(116,73,190,.2),transparent 33%),radial-gradient(ellipse at 50% 100%,rgba(34,103,125,.12),transparent 42%),#070a13;letter-spacing:.005em}
+.glass{background:linear-gradient(135deg,rgba(255,255,255,.105),rgba(145,175,235,.035) 48%,rgba(255,255,255,.055));border:1px solid rgba(210,225,255,.18);box-shadow:0 22px 65px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.17),inset 0 -1px 0 rgba(255,255,255,.035);backdrop-filter:blur(26px) saturate(165%);-webkit-backdrop-filter:blur(26px) saturate(165%)}
+.nav{background:rgba(13,20,37,.62);border-color:rgba(190,214,255,.2);box-shadow:0 15px 50px rgba(0,0,0,.28),inset 0 1px 0 #ffffff20;backdrop-filter:blur(30px) saturate(175%);-webkit-backdrop-filter:blur(30px) saturate(175%)}
+.brand,.loader-brand{font-weight:900;letter-spacing:-.045em}
+h1,h2,h3,.section-title,.typing,.kicker,.eyebrow{font-family:"Roboto",Arial,sans-serif!important}
+h1{font-weight:900;letter-spacing:-.055em;line-height:1.02}
+h2,.section-title{font-weight:800;letter-spacing:-.035em}
+h3{font-weight:700;letter-spacing:-.02em}
+.hero-copy,.section-desc,.project-card p,.portfolio-body p,.about-copy p{line-height:1.75}
+.section{padding-top:76px;padding-bottom:76px}
+.section-head{margin-bottom:25px}
+.about-copy,.edu-card,.stat-card,.project-card,.music-card,.comment-card,.contact-card,.portfolio-card{border:1px solid rgba(204,222,255,.16);background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.025));box-shadow:0 18px 48px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.12);backdrop-filter:blur(24px) saturate(155%);-webkit-backdrop-filter:blur(24px) saturate(155%)}
+.about-copy,.comment-card,.contact-card{border-radius:30px}
+.edu-card,.stat-card,.project-card,.portfolio-card{border-radius:24px}
+.project-card,.portfolio-card,.contact-link,.tech-item,.tab,.btn,.icon-btn{transition:transform .24s ease,border-color .24s ease,background .24s ease,box-shadow .24s ease}
+.project-card:hover,.portfolio-card:hover{transform:translateY(-5px);border-color:rgba(151,190,255,.42);box-shadow:0 25px 55px rgba(0,0,0,.28),inset 0 1px 0 #ffffff20}
+.project-icon,.stat-icon,.contact-link .symbol{border:1px solid rgba(177,205,255,.16);background:linear-gradient(145deg,rgba(129,174,255,.2),rgba(174,139,255,.1));box-shadow:inset 0 1px 0 #ffffff16}
+.chip{background:rgba(125,166,255,.1);border-color:rgba(154,190,255,.22);color:#d4e3ff;font-weight:500}
+.tabs{background:rgba(16,24,42,.55);border:1px solid rgba(200,220,255,.17);box-shadow:inset 0 1px 0 #ffffff16,0 12px 35px #0003;backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
+.tab{font-weight:700;letter-spacing:.01em}
+.tab.active{background:linear-gradient(120deg,rgba(94,147,237,.78),rgba(130,105,202,.72));border:1px solid rgba(220,235,255,.25);box-shadow:0 8px 25px rgba(73,112,194,.28),inset 0 1px 0 #ffffff30}
+.portfolio-art{position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 20%,rgba(117,174,255,.3),transparent 55%),linear-gradient(135deg,#15294a,#17162e 70%,#102b3b)}
+.portfolio-art:after{content:"";position:absolute;inset:12px;border:1px solid rgba(255,255,255,.1);border-radius:16px;pointer-events:none}
+.portfolio-art span{font-weight:900;letter-spacing:-.055em}
+.tech-item{background:rgba(255,255,255,.045);border-color:rgba(196,218,255,.13);box-shadow:inset 0 1px 0 rgba(255,255,255,.07)}
+.tech-item:hover{background:rgba(125,165,255,.1);box-shadow:0 12px 28px rgba(0,0,0,.2)}
+.tech-item b{font-weight:700;letter-spacing:.005em}
+.comment,.contact-link{background:rgba(255,255,255,.045);border-color:rgba(200,220,255,.13)}
+.field input,.field textarea{background:rgba(4,9,20,.38);border-color:rgba(196,218,255,.18);font-size:14px}
+.field input:focus,.field textarea:focus{border-color:rgba(137,181,255,.72);box-shadow:0 0 0 4px rgba(115,160,255,.1)}
+.btn{background:linear-gradient(115deg,#477fda,#7666c5);border:1px solid rgba(224,236,255,.2);box-shadow:0 10px 28px rgba(67,105,190,.25),inset 0 1px 0 rgba(255,255,255,.22);font-weight:800}
+.btn:hover,.icon-btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(67,105,190,.25)}
+.spotify{border:1px solid rgba(255,255,255,.14);box-shadow:0 18px 40px #0004}
+/* ID CARD: keep the recognizable physical ID-card concept, refine spacing and legibility. */
+.hang-stage{height:570px}
+.card-scene{width:280px;height:410px}
+.face{border:5px solid #101827;border-radius:20px;box-shadow:0 30px 65px rgba(0,0,0,.52),0 0 0 1px rgba(255,255,255,.13)}
+.paper{padding:11px;background-color:#eee8d9;background-image:linear-gradient(135deg,rgba(255,255,255,.42),transparent 48%),repeating-linear-gradient(0deg,transparent 0 13px,rgba(36,59,88,.045) 13px 14px),repeating-linear-gradient(90deg,transparent 0 13px,rgba(36,59,88,.04) 13px 14px)}
+.card-top{margin-top:8px;gap:7px}
+.junior{font-size:10px;letter-spacing:.11em;padding:7px 10px;border-radius:5px}
+.school-mini{border-radius:5px;padding:4px 7px}
+.dev-word{font-size:36px;letter-spacing:-1.8px;margin:12px 0 9px;font-weight:900}
+.portrait{height:205px;border-radius:8px;border:2px solid #18365d;background:linear-gradient(145deg,#17375e,#102747)}
+.portrait img{object-fit:contain;object-position:center center}
+.vertical{right:5px;top:7px;bottom:7px;border-radius:4px;font-size:8px;letter-spacing:.04em}
+.nameplate{position:relative;left:auto;bottom:auto;transform:none;display:block;width:max-content;max-width:100%;margin:7px auto 7px;padding:6px 10px;border:1px solid rgba(16,24,39,.12);border-radius:5px;font-size:9px;letter-spacing:.035em;line-height:1.25;box-shadow:0 4px 12px rgba(0,0,0,.16);text-align:center}
+.card-foot{padding:8px 11px;background:linear-gradient(100deg,#102346,#17375e)}
+.card-foot b{font-size:16px;letter-spacing:.035em}
+.card-foot small{font-size:8px;line-height:1.25}
+.qr-wrap{border-radius:8px;padding:10px;margin-top:13px;background:linear-gradient(145deg,#172b4a,#0d1c35)}
+.qr-wrap img{width:150px;height:150px;border-radius:4px}
+.back-name{border-radius:6px;padding:8px}
+@media(max-width:760px){
+ .section{padding:56px 0}.about-copy{padding:23px}.music-card{padding:22px}
+ .portfolio-grid{gap:14px}.tech-grid{gap:10px}.tech-item{padding:15px 8px}
+ .nav{height:60px;top:10px}.hero{padding-top:100px}
+}
+@media(max-width:380px){
+ .hang-stage{transform:scale(.88);transform-origin:top center;margin-bottom:-68px}
+ .container{width:calc(100% - 28px)}.section-title{font-size:29px}
+}
+@media(prefers-reduced-transparency:reduce){.glass,.about-copy,.edu-card,.stat-card,.project-card,.music-card,.comment-card,.contact-card,.portfolio-card{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(18,27,46,.94)}}
+
 </style>
 </head>
-<body>
+<body class="loading">
+<div id="loader" aria-label="Memuat portfolio">
+ <div class="loader-inner">
+  <div class="loader-brand">DappakDev<span>.</span></div>
+  <div class="loader-caption">Preparing portfolio experience</div>
+  <div class="loader-track"><div class="loader-fill" id="loaderFill"></div></div>
+  <div class="loader-percent" id="loaderPercent">0%</div>
+ </div>
+</div>
 <canvas id="stars"></canvas><div class="ambient a"></div><div class="ambient b"></div>
+<div id="site">
 <header class="nav glass">
-<a class="brand" href="#home">DappakDev<span>.</span></a>
-<nav class="navlinks"><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#portfolio">Portfolio</a><a href="#comments">Comments</a><a href="#contact">Contact</a></nav>
-<div class="nav-actions"><button class="icon-btn" id="menuBtn" aria-label="Buka menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+ <a class="brand" href="#home">DappakDev<span>.</span></a>
+ <nav class="navlinks"><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#portfolio">Portfolio</a><a href="#comments">Comments</a><a href="#contact">Contact</a></nav>
+ <div class="nav-actions"><button class="icon-btn" id="menuBtn" aria-label="Buka menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
 </header>
 <nav class="mobile-menu glass" id="mobileMenu"><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#music">Music</a><a href="#portfolio">Portfolio</a><a href="#comments">Comments</a><a href="#contact">Contact</a></nav>
 <main class="container">
 <section class="hero" id="home">
-<div class="eyebrow"><span class="pulse"></span> JUNIOR DEVELOPER · CREATIVE EXPLORER</div>
-<div class="hang-stage" id="hangStage">
-<svg class="strap-svg" viewBox="0 0 320 570" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="strapGradient" x1="0" x2="1"><stop offset="0" stop-color="#080b12"/><stop offset=".32" stop-color="#626a7b"/><stop offset=".55" stop-color="#1b2230"/><stop offset="1" stop-color="#05070c"/></linearGradient><filter id="ropeBlur"><feGaussianBlur stdDeviation="3"/></filter></defs><path id="ropeShadow" stroke="#000" stroke-width="31" fill="none" opacity=".6" filter="url(#ropeBlur)"/><path id="ropeMain" stroke="url(#strapGradient)" stroke-width="24" fill="none" stroke-linecap="round"/><path id="ropeHighlight" stroke="#b8c2d5" stroke-width="1.2" fill="none" opacity=".45"/></svg>
-<div class="hang" id="hang"><div class="clip"></div><div class="ring"></div><div class="card-scene"><div class="idcard" id="idcard">
-<div class="face"><div class="paper"><div class="hole"></div><div class="card-top"><div class="junior">JUNIOR</div><div class="school-mini"><b>SMPN 11</b><small>BANDAR LAMPUNG</small></div></div><div class="dev-word">DEVELOPER</div><div class="portrait"><img src="profile.jpg" alt="Foto Daffa"><div class="vertical">DEVELOPER WEBSITE</div><div class="nameplate">DAFFA ANDHIKA PRAJA</div></div><div class="card-foot"><b>PORTFOLIO</b><small>Don't repeat<br>yourself</small></div></div></div>
-<div class="face back"><div class="paper back-paper"><div class="hole"></div><div class="card-top"><div class="scan">SCAN HERE</div><div class="school-mini"><b>SMPN 11</b><small>BANDAR LAMPUNG</small></div></div><div class="qr-wrap"><strong>CONNECT OUR</strong><small>— SOSMED —</small><img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&color=0a1a4a&bgcolor=ffffff&data=https%3A%2F%2Fwa.me%2F6283879195047" alt="QR WhatsApp"></div><div class="back-name"><b>DAFFA ANDHIKA PRAJA</b><small>— Junior Developer —</small></div></div></div>
-</div></div></div></div>
-<h1><span>Welcome to</span><br>My Portfolio</h1><div class="typing" id="typing"></div>
-<p class="hint">Tarik kartu dengan lembut · Lepaskan untuk melihat ayunannya · Klik untuk membalik kartu</p>
-<p class="hero-copy">Aku suka ngulik hal baru, bereksperimen dengan kode, dan mengubah ide random menjadi sesuatu yang nyata. Mulai dari visual, animasi, sampai interaksi yang membuat pengalaman digital terasa lebih hidup.</p>
+ <div class="eyebrow"><span class="pulse"></span> JUNIOR DEVELOPER · CREATIVE EXPLORER</div>
+ <div class="hang-stage" id="hangStage">
+  <svg class="strap-svg" viewBox="0 0 320 570" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="strapGradient" x1="0" x2="1"><stop offset="0" stop-color="#080b12"/><stop offset=".32" stop-color="#626a7b"/><stop offset=".55" stop-color="#1b2230"/><stop offset="1" stop-color="#05070c"/></linearGradient><filter id="ropeBlur"><feGaussianBlur stdDeviation="3"/></filter></defs><path id="ropeShadow" stroke="#000" stroke-width="31" fill="none" opacity=".6" filter="url(#ropeBlur)"/><path id="ropeMain" stroke="url(#strapGradient)" stroke-width="24" fill="none" stroke-linecap="round"/><path id="ropeHighlight" stroke="#b8c2d5" stroke-width="1.2" fill="none" opacity=".45"/></svg>
+  <div class="hang" id="hang"><div class="clip"></div><div class="ring"></div><div class="card-scene"><div class="idcard" id="idcard">
+   <div class="face"><div class="paper"><div class="hole"></div><div class="card-top"><div class="junior">JUNIOR</div><div class="school-mini"><b>SMPN 11</b><small>BANDAR LAMPUNG</small></div></div><div class="dev-word">DEVELOPER</div><div class="portrait"><img src="profile.jpg" alt="Foto Daffa"><div class="vertical">DEVELOPER WEBSITE</div></div><div class="nameplate">DAFFA ANDHIKA PRAJA</div><div class="card-foot"><b>PORTFOLIO</b><small>Don't repeat<br>yourself</small></div></div></div>
+   <div class="face back"><div class="paper back-paper"><div class="hole"></div><div class="card-top"><div class="scan">SCAN HERE</div><div class="school-mini"><b>SMPN 11</b><small>BANDAR LAMPUNG</small></div></div><div class="qr-wrap"><strong>CONNECT OUR</strong><small>— SOSMED —</small><img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&color=0a1a4a&bgcolor=ffffff&data=https%3A%2F%2Fwa.me%2F6283879195047" alt="QR WhatsApp"></div><div class="back-name"><b>DAFFA ANDHIKA PRAJA</b><small>— Junior Developer —</small></div></div></div>
+  </div></div></div>
+ </div>
+ <h1><span>Welcome to</span><br>My Portfolio</h1><div class="typing" id="typing"></div>
+  <p class="hint">Tarik kartu dengan lembut · Lepaskan untuk melihat ayunannya · Klik untuk membalik kartu</p>
+ <p class="hero-copy">Aku suka ngulik hal baru, bereksperimen dengan kode, dan mengubah ide random menjadi sesuatu yang nyata. Mulai dari visual, animasi, sampai interaksi yang membuat pengalaman digital terasa lebih hidup.</p>
 </section>
-
 <section class="section" id="about"><div class="section-head"><div class="kicker">A little introduction</div><h2 class="section-title">Hi, I'm Daffa.</h2><p class="section-desc">Kenalan singkat dengan orang di balik DappakDev.</p></div>
-<div class="about-grid"><img class="about-photo glass" src="profile.jpg" alt="Potret Daffa Andhika Praja"><div class="about-copy glass"><h3>DAFFA ANDHIKA PRAJA</h3><p>Saya seorang junior developer yang tertarik pada pengembangan website, desain antarmuka, dan eksperimen interaktif. Saya senang mempelajari teknologi baru dan mengembangkan ide menjadi proyek yang bisa dicoba. Saya juga mengelola DAP ORDER sebagai proyek toko produk digital.</p><div class="chips"><span class="chip">Web Development</span><span class="chip">UI Experiments</span><span class="chip">Creative Coding</span><span class="chip">Digital Product</span></div></div></div>
+ <div class="about-grid reveal"><img class="about-photo" src="profile.jpg" alt="Daffa Andhika Praja"><div class="about-copy glass"><h3>Curious mind, creative builder.</h3><p>Saya seorang junior developer yang tertarik pada dunia web development, desain antarmuka, teknologi, dan eksperimen digital. Saya senang mempelajari hal baru dan mengembangkan ide menjadi karya yang bisa digunakan.</p><div class="chips"><span class="chip">Web Development</span><span class="chip">UI/UX Exploration</span><span class="chip">Creative Coding</span><span class="chip">Always Learning</span></div></div></div>
 </section>
-
-<section class="section" id="education"><div class="section-head"><div class="kicker">Learning journey</div><h2 class="section-title">Education & Stats</h2></div>
-<div class="grid-2"><article class="edu-card glass"><div class="edu-row"><img class="school-logo" src="https://smpn11balam.sch.id/favicon.ico" alt="Logo SMPN 11 Bandar Lampung" onerror="this.src='https://cdn-icons-png.flaticon.com/512/167/167707.png'"><div><h3>SMPN 11 Bandar Lampung</h3><p>Sekolah Menengah Pertama</p><div class="year">2025 — Sekarang</div></div></div><p class="form-note">Logo ditampilkan dari aset situs sekolah; jika tidak sesuai, ganti dengan file logo resmi sekolah.</p></article>
-<article class="stat-card glass"><div><small>PROJECTS</small><p class="muted">Proyek yang ditampilkan</p></div><strong>02</strong><div class="stat-icon">⌘</div></article></div>
+<section class="section" id="education"><div class="section-head"><div class="kicker">Learning journey</div><h2 class="section-title">Education & Growth</h2><p class="section-desc">Perjalanan belajar dan proses mengembangkan kemampuan.</p></div>
+ <div class="grid-2 reveal"><article class="edu-card glass"><div class="edu-row"><img class="school-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Logo_Kementerian_Pendidikan%2C_Kebudayaan%2C_Riset%2C_dan_Teknologi_Republik_Indonesia.svg/512px-Logo_Kementerian_Pendidikan%2C_Kebudayaan%2C_Riset%2C_dan_Teknologi_Republik_Indonesia.svg.png" alt="Logo pendidikan"><div><h3>SMPN 11 Bandar Lampung</h3><p>Student · Junior High School</p><div class="year">Currently studying</div></div></div></article>
+ <article class="stat-card glass"><div><small>DEVELOPMENT STATUS</small><h3>Learning by building</h3><p class="muted">Practice, explore, improve.</p></div><div class="stat-icon">⌘</div></article></div>
 </section>
-
-<section class="section" id="projects"><div class="section-head"><div class="kicker">Selected work</div><h2 class="section-title">Projects in progress.</h2><p class="section-desc">Beberapa karya dan eksperimen yang sedang dikembangkan.</p></div>
-<div class="grid-2"><article class="project-card glass"><div class="project-icon">↗</div><h3>DAP ORDER</h3><p>Website katalog dan pemesanan produk digital dengan alur order melalui website.</p><a class="text-link" href="https://daporder-produk.vercel.app" target="_blank" rel="noopener">Kunjungi proyek ↗</a></article>
-<article class="project-card glass"><div class="project-icon">◈</div><h3>DappakDev Portfolio</h3><p>Website portfolio pribadi dengan ID card 3D interaktif, animasi, dan sistem komentar berbasis database.</p><a class="text-link" href="#home">Lihat halaman ini ↑</a></article></div>
+<section class="section" id="projects"><div class="section-head"><div class="kicker">Selected experiments</div><h2 class="section-title">Projects & Experiments</h2><p class="section-desc">Beberapa hal yang sedang dibangun dan dieksplorasi.</p></div>
+ <div class="grid-2 reveal"><article class="project-card glass"><div class="project-icon">⌘</div><h3>DAP ORDER</h3><p>Situs website katalog produk dengan sistem pemesanan dan pembayaran QRIS.</p><a class="text-link" href="https://daporder-produk.vercel.app" target="_blank" rel="noopener">Visit project ↗</a></article>
+ <article class="project-card glass"><div class="project-icon">✦</div><h3>DappakDev Portfolio</h3><p>Personal portfolio dengan interaksi 3D, animasi, dan tampilan Liquid Glass.</p><a class="text-link" href="#home">Explore this page ↗</a></article></div>
 </section>
-
-<section class="section" id="music"><div class="music-card glass"><div><div class="kicker">Now playing</div><h2>A little music.<br><span>A lot of ideas.</span></h2><p>Musik yang menemani proses belajar, ngoding, dan mengembangkan ide. Playlist ini bisa diganti ke playlist Spotify milikmu.</p><a class="text-link" href="https://open.spotify.com/playlist/37i9dQZF1DX4WYpdgoIcn6" target="_blank" rel="noopener">Buka di Spotify ↗</a></div><iframe class="spotify" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX4WYpdgoIcn6?utm_source=generator" title="Spotify playlist" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div></section>
-
-<section class="section" id="portfolio"><div class="section-head"><div class="kicker">Explore</div><h2 class="section-title">Portfolio.</h2><p class="section-desc">Proyek dan teknologi yang sedang dipelajari atau pernah dieksplorasi.</p></div>
-<div class="tabs glass"><button class="tab active" data-tab="works">Projects</button><button class="tab" data-tab="stack">Tech stack</button></div>
-<div id="works" class="portfolio-grid"><article class="portfolio-card glass"><div class="portfolio-art"><span>DAP / ORDER</span></div><div class="portfolio-body"><h3>DAP ORDER — Digital Store</h3><p>Proyek website katalog dan order produk digital. Dibangun sebagai eksperimen alur pembelian melalui web.</p><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div><a class="text-link" href="https://daporder-produk.vercel.app" target="_blank" rel="noopener">Open project ↗</a></div></article>
-<article class="portfolio-card glass"><div class="portfolio-art"><span>3D / CARD</span></div><div class="portfolio-body"><h3>Interactive ID Card</h3><p>Eksperimen animasi kartu identitas dengan drag, momentum, ayunan tali, dan efek flip.</p><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div></div></article></div>
-<div id="stack" class="tech-grid" hidden>
-<div class="tech-item"><img src="https://cdn.simpleicons.org/html5/E34F26" alt=""><b>HTML5</b></div><div class="tech-item"><img src="https://cdn.simpleicons.org/css3/1572B6" alt=""><b>CSS3</b></div><div class="tech-item"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt=""><b>JavaScript</b></div><div class="tech-item"><img src="https://cdn.simpleicons.org/react/61DAFB" alt=""><b>React</b></div><div class="tech-item"><img src="https://cdn.simpleicons.org/threedotjs/ffffff" alt=""><b>Three.js</b></div><div class="tech-item"><img src="https://cdn.simpleicons.org/supabase/3ECF8E" alt=""><b>Supabase</b></div><div class="tech-item"><img src="https://cdn.simpleicons.org/github/ffffff" alt=""><b>GitHub</b></div><div class="tech-item"><img src="https://cdn.simpleicons.org/vercel/ffffff" alt=""><b>Vercel</b></div><div class="tech-item"><img src="https://cdn.simpleicons.org/figma/F24E1E" alt=""><b>Figma</b></div><div class="tech-item"><img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" alt=""><b>VS Code</b></div><div class="tech-item"><img src="https://cdn.simpleicons.org/python/3776AB" alt=""><b>Python</b></div><div class="tech-item"><img src="https://cdn.simpleicons.org/canva/00C4CC" alt=""><b>Canva</b></div>
-</div><p class="form-note">Daftar ini adalah teknologi/tools yang dicantumkan pada portfolio, bukan klaim tingkat kemahiran.</p>
+<section class="section" id="music"><div class="section-head"><div class="kicker">On repeat</div><h2 class="section-title">Music Corner</h2><p class="section-desc">Musik yang menemani proses belajar dan berkarya.</p></div>
+ <div class="music-card glass reveal"><div><h2>Listen to<br><span>the vibe.</span></h2><p>Putar playlist Spotify langsung di sini. Kalau pemutar tidak tersedia, buka Spotify lewat tautan di bawah.</p><div class="music-actions"><a class="spotify-link" href="https://open.spotify.com/" target="_blank" rel="noopener">♫ Open Spotify ↗</a><span class="music-note">Spotify embedded player</span></div></div><iframe class="spotify" src="https://open.spotify.com/embed/playlist/37i9dQZF1DXcBWIGoYBM5M?utm_source=generator" title="Spotify playlist" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
 </section>
-
-<section class="section" id="comments"><div class="comment-card glass"><div class="comment-top"><div><div class="kicker">Guestbook</div><h2>Leave a comment.</h2></div><span class="count" id="commentCount">0 komentar</span></div><p class="section-desc">Tinggalkan pesan, saran, atau sekadar menyapa. Komentar akan tersimpan di database setelah Supabase dikonfigurasi.</p>
-<div id="commentList" class="comment-list"><p class="muted">Memuat komentar...</p></div>
-<form class="comment-form" id="commentForm"><div class="form-row"><div class="field"><label for="commentName">Nama</label><input id="commentName" maxlength="40" required placeholder="Nama kamu"></div><div class="field"><label for="commentEmail">Email (tidak ditampilkan)</label><input id="commentEmail" type="email" maxlength="120" placeholder="opsional"></div></div><div class="field"><label for="commentBody">Komentar</label><textarea id="commentBody" maxlength="700" required placeholder="Tulis komentar dengan sopan..."></textarea></div><button class="btn" id="commentSubmit" type="submit">Kirim komentar</button><p class="form-note">Jangan masukkan informasi pribadi atau data sensitif ke komentar publik.</p><p id="commentStatus" class="status" role="status"></p></form>
-<div id="ownerPanel" class="comment-form" hidden><h3>Owner tools</h3><p class="muted">Masuk menggunakan akun owner Supabase untuk membalas komentar.</p><div class="form-row"><div class="field"><label for="ownerEmail">Email owner</label><input id="ownerEmail" type="email" autocomplete="username"></div><div class="field"><label for="ownerPassword">Password</label><input id="ownerPassword" type="password" autocomplete="current-password"></div></div><button class="btn secondary" id="ownerLogin" type="button">Login owner</button><button class="btn secondary" id="ownerLogout" type="button" hidden>Logout owner</button><p id="ownerStatus" class="status" role="status"></p></div>
-</div></section>
-
-<section class="section" id="contact"><div class="contact-card glass"><div class="kicker">Get in touch</div><h2>Let's connect.</h2><p>Ada yang mau didiskusikan? Isi form ini untuk membuka WhatsApp dengan pesan yang sudah disiapkan.</p>
-<form id="contactForm"><div class="form-row"><div class="field"><label for="contactName">Nama</label><input id="contactName" required placeholder="Nama kamu"></div><div class="field"><label for="contactEmail">Email</label><input id="contactEmail" type="email" required placeholder="email@example.com"></div></div><div class="field"><label for="contactMessage">Pesan</label><textarea id="contactMessage" required placeholder="Tulis pesan..."></textarea></div><button class="btn" type="submit">Kirim via WhatsApp ↗</button></form>
-<div class="contact-links"><a class="contact-link" href="https://instagram.com/dappaksec1337" target="_blank" rel="noopener"><span class="symbol">◎</span><span><b>Instagram</b><small>@dappaksec1337</small></span></a><a class="contact-link" href="https://tiktok.com/@dappak_md" target="_blank" rel="noopener"><span class="symbol">♪</span><span><b>TikTok</b><small>@dappak_md</small></span></a><a class="contact-link" href="https://wa.me/6283879195047" target="_blank" rel="noopener"><span class="symbol">◉</span><span><b>WhatsApp</b><small>6283879195047</small></span></a><a class="contact-link" href="mailto:d13000196@gmail.com"><span class="symbol">✉</span><span><b>Email</b><small>d13000196@gmail.com</small></span></a></div></div></section>
+<section class="section" id="portfolio"><div class="section-head"><div class="kicker">Tools & creations</div><h2 class="section-title">Portfolio Showcase</h2><p class="section-desc">Kumpulan karya dan teknologi yang sedang dipelajari.</p></div>
+ <div class="tabs glass reveal"><button class="tab active" type="button" data-tab="works"><span>✦</span> Projects</button><button class="tab" type="button" data-tab="stack"><span>⌘</span> Tech Stack</button></div>
+ <div id="works" class="portfolio-grid reveal"><article class="portfolio-card glass"><div class="portfolio-art"><span>DAP</span></div><div class="portfolio-body"><h3>DAP ORDER</h3><p>Product catalog and order website experiment.</p><a class="text-link" href="https://daporder-produk.vercel.app" target="_blank" rel="noopener">View project ↗</a></div></article>
+ <article class="portfolio-card glass"><div class="portfolio-art"><span>DEV.</span></div><div class="portfolio-body"><h3>DappakDev Website</h3><p>Personal portfolio and creative web playground.</p><a class="text-link" href="#home">View portfolio ↗</a></div></article></div>
+ <div id="stack" class="tech-grid reveal" hidden>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt=""><b>HTML5</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt=""><b>CSS3</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt=""><b>JavaScript</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt=""><b>TypeScript</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt=""><b>React</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt=""><b>Next.js</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" alt=""><b>Three.js</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt=""><b>Node.js</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt=""><b>Python</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt=""><b>PHP</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt=""><b>MySQL</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt=""><b>PostgreSQL</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt=""><b>Supabase</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt=""><b>Firebase</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt=""><b>Tailwind CSS</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt=""><b>Vercel</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt=""><b>Git</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt=""><b>GitHub</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt=""><b>Figma</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt=""><b>VS Code</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" alt=""><b>Canva</b></div>
+  <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/openai/openai-original.svg" alt=""><b>ChatGPT</b></div>
+ </div>
+</section>
+<section class="section" id="comments"><div class="section-head"><div class="kicker">Community notes</div><h2 class="section-title">Guestbook</h2><p class="section-desc">Tinggalkan komentar singkat untuk DappakDev.</p></div>
+ <div class="comment-card glass reveal"><div class="comment-top"><h2>Comments</h2><span class="count" id="commentCount">0 comments</span></div><div class="comment-list" id="commentList"><p class="muted">Memuat komentar...</p></div>
+ <form class="comment-form" id="commentForm"><h3>Write a comment</h3><div class="form-row"><div class="field"><label for="commentName">Nama</label><input id="commentName" name="name" maxlength="32" placeholder="Nama kamu" required></div><div class="field"><label for="commentMessage">Komentar</label><textarea id="commentMessage" name="message" maxlength="500" placeholder="Tulis komentar..." required></textarea></div></div><button class="btn" id="commentSubmit" type="submit">Kirim komentar</button><p class="form-note">Komentar publik akan terlihat oleh pengunjung lain.</p><p class="status" id="commentStatus" role="status"></p></form></div>
+</section>
+<section class="section" id="contact"><div class="section-head"><div class="kicker">Let's connect</div><h2 class="section-title">Get in Touch</h2><p class="section-desc">Temukan dan hubungi saya melalui platform berikut.</p></div>
+ <div class="contact-card glass reveal"><h2>Let's talk.</h2><p>Terbuka untuk obrolan, ide, dan kolaborasi seputar teknologi serta pengembangan web.</p><div class="contact-links">
+  <a class="contact-link" href="https://www.instagram.com/" target="_blank" rel="noopener"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><span><b>Instagram</b><small>Social media</small></span></a>
+  <a class="contact-link" href="https://www.tiktok.com/" target="_blank" rel="noopener"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3v11.2a4.3 4.3 0 1 1-4-4.3"/><path d="M14 3c.5 3.2 2.3 5.1 5.5 5.5"/></svg></span><span><b>TikTok</b><small>Short videos</small></span></a>
+  <a class="contact-link" href="https://wa.me/6283879195047" target="_blank" rel="noopener"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3 20l.9-4.7a8.5 8.5 0 1 1 16.6-3.6Z"/><path d="M8.5 8.5c.8 2.8 2.2 4.2 5 5"/></svg></span><span><b>WhatsApp</b><small>Direct message</small></span></a>
+  <a class="contact-link" href="mailto:hello@dappakdev.com"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span><b>Email</b><small>Send an email</small></span></a>
+ </div></div>
+</section>
 <footer><b>DappakDev.</b><p>© 2026 Daffa Andhika Praja. Built with curiosity.</p></footer>
 </main>
-
+</div>
 <script>
-/* === SUPABASE CONFIG ===
-   Isi URL project dan publishable/anon key dari Supabase.
-   Jangan pernah masukkan service_role/secret key ke file frontend.
-*/
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY";
-const supabaseReady = window.supabase && SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("YOUR_") && !SUPABASE_ANON_KEY.includes("YOUR_");
-const db = supabaseReady ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
-let commentsCache = [];
-const $ = (id)=>document.getElementById(id);
-function setStatus(id,msg,error=false){const el=$(id);if(el){el.textContent=msg;el.classList.toggle("error",error)}}
-function safeText(tag,text,className){const el=document.createElement(tag);if(className)el.className=className;el.textContent=text??"";return el}
-function relativeTime(value){const d=new Date(value);if(Number.isNaN(d.getTime()))return "baru saja";return new Intl.DateTimeFormat("id-ID",{dateStyle:"medium",timeStyle:"short"}).format(d)}
-function renderComments(){
- const list=$("commentList");list.replaceChildren();
- $("commentCount").textContent=`${commentsCache.length} komentar`;
- if(!commentsCache.length){list.append(safeText("p","Belum ada komentar. Jadilah yang pertama!","muted"));return}
- for(const item of commentsCache){
-  const article=document.createElement("article");article.className="comment";
-  const avatar=safeText("div",(item.name||"P").trim().slice(0,1).toUpperCase(),"avatar");avatar.style.display="grid";avatar.style.placeItems="center";avatar.style.fontWeight="700";avatar.style.color="#c9dcff";
-  const main=document.createElement("div");main.className="comment-main";
-  const heading=document.createElement("div");heading.className="comment-name";heading.append(document.createTextNode(item.name||"Pengunjung"));
-  if(item.is_owner){heading.append(safeText("span","OWNER","owner-badge"))}
-  main.append(heading,safeText("small",relativeTime(item.created_at),"comment-time"),safeText("p",item.body,"comment-text"));
-  const reply=item.replies?.[0];
-  if(reply){const box=document.createElement("div");box.className="reply";box.append(safeText("b","DappakDev · Owner"),safeText("p",reply.body));main.append(box)}
-  if(db && ownerSession){const tools=document.createElement("div");tools.className="reply-tools";const input=document.createElement("textarea");input.maxLength=700;input.placeholder="Tulis balasan owner...";const btn=safeText("button","Kirim balasan","btn");btn.type="button";btn.addEventListener("click",()=>sendReply(item.id,input,btn));tools.append(input,btn);main.append(tools)}
-  article.append(avatar,main);list.append(article);
- }
-}
-async function loadComments(){
- if(!db){commentsCache=[];renderComments();setStatus("commentStatus","Supabase belum dikonfigurasi. Isi URL dan publishable/anon key, lalu jalankan SQL setup.");return}
- const {data,error}=await db.from("comments").select("id,name,body,created_at,is_owner,replies(id,body,created_at)").order("created_at",{ascending:false}).limit(100);
- if(error){$("commentList").replaceChildren(safeText("p","Komentar belum bisa dimuat. Periksa tabel, izin Data API, dan policy Supabase.","muted"));setStatus("commentStatus",error.message,true);return}
- commentsCache=data||[];renderComments();
-}
-$("commentForm").addEventListener("submit",async e=>{
- e.preventDefault();if(!db){setStatus("commentStatus","Hubungkan Supabase terlebih dahulu melalui konfigurasi di bagian JavaScript.",true);return}
- const name=$("commentName").value.trim(),body=$("commentBody").value.trim();
- if(name.length<2||body.length<2){setStatus("commentStatus","Nama dan komentar minimal 2 karakter.",true);return}
- const btn=$("commentSubmit");btn.disabled=true;btn.textContent="Mengirim...";
- const {error}=await db.from("comments").insert({name,body});
- btn.disabled=false;btn.textContent="Kirim komentar";
- if(error){setStatus("commentStatus","Komentar gagal dikirim: "+error.message,true);return}
- $("commentForm").reset();setStatus("commentStatus","Komentar berhasil dikirim.");await loadComments();
-});
-let ownerSession=null;
-async function refreshOwner(){
- if(!db)return;const {data}=await db.auth.getSession();ownerSession=data.session;
- document.body.classList.toggle("owner-mode",!!ownerSession);$("ownerLogin").hidden=!!ownerSession;$("ownerLogout").hidden=!ownerSession;
- renderComments();
-}
-$("ownerLogin").addEventListener("click",async()=>{
- if(!db){setStatus("ownerStatus","Konfigurasikan Supabase terlebih dahulu.",true);return}
- const email=$("ownerEmail").value.trim(),password=$("ownerPassword").value;
- const {error}=await db.auth.signInWithPassword({email,password});
- if(error){setStatus("ownerStatus","Login gagal: "+error.message,true);return}
- $("ownerPassword").value="";setStatus("ownerStatus","Login owner berhasil.");await refreshOwner();await loadComments();
-});
-$("ownerLogout").addEventListener("click",async()=>{if(db){await db.auth.signOut();setStatus("ownerStatus","Logout berhasil.");await refreshOwner()}});
-async function sendReply(commentId,input,button){
- const body=input.value.trim();if(body.length<2)return;
- button.disabled=true;
- const {error}=await db.from("replies").insert({comment_id:commentId,body});
- button.disabled=false;
- if(error){setStatus("ownerStatus","Balasan gagal: "+error.message,true);return}
- input.value="";setStatus("ownerStatus","Balasan terkirim.");await loadComments();
-}
-if(db){
- refreshOwner();loadComments();
- db.channel("public-comments-live").on("postgres_changes",{event:"*",schema:"public",table:"comments"},loadComments).on("postgres_changes",{event:"*",schema:"public",table:"replies"},loadComments).subscribe();
- db.auth.onAuthStateChange(()=>refreshOwner());
-}else{loadComments()}
-$("ownerPanel").hidden=false;
-
-/* ID CARD: bounded drag, velocity smoothing, damped pendulum, rope follows card */
-const hang=$("hang"),card=$("idcard"),rope=$("ropeMain"),shadow=$("ropeShadow"),highlight=$("ropeHighlight");
-let x=0,y=0,angle=0,vx=0,vy=0,va=0,drag=false,startX=0,startY=0,lastX=0,lastY=0,lastAt=0,moved=0,downAt=0,frame=0;
-const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
-function drawRope(){
- const endX=160+x*.55,endY=151+y*.38,curve=clamp(vx*8,-50,50),twist=Math.sin(angle*Math.PI/45)*16;
- const d=`M160 0 C ${160+curve} 54, ${endX-curve+twist} ${endY*.53}, ${endX} ${endY}`;
- rope.setAttribute("d",d);shadow.setAttribute("d",d);
- highlight.setAttribute("d",`M153 0 C ${153+curve} 54, ${endX-curve+twist-7} ${endY*.53}, ${endX-7} ${endY}`);
-}
-function renderCard(){hang.style.transform=`translate3d(calc(-50% + ${x}px),${y}px,0) rotate(${angle}deg)`;drawRope()}
-function tick(){
- if(drag)return;
- vx=(vx-.018*x)*.94;vy=(vy+.035-.018*y)*.94;va=(va-.035*angle)*.9;
- x+=vx;y+=vy;angle+=va;
- x=clamp(x,-112,112);y=clamp(y,-55,145);angle=clamp(angle,-36,36);renderCard();
- if(Math.abs(x)<.12&&Math.abs(y)<.12&&Math.abs(vx)<.08&&Math.abs(vy)<.08&&Math.abs(angle)<.1&&Math.abs(va)<.08){x=y=angle=vx=vy=va=0;renderCard();frame=0;return}
- frame=requestAnimationFrame(tick)
-}
-hang.addEventListener("pointerdown",e=>{
- drag=true;moved=0;downAt=performance.now();startX=lastX=e.clientX;startY=lastY=e.clientY;lastAt=performance.now();
- if(frame)cancelAnimationFrame(frame);frame=0;hang.setPointerCapture(e.pointerId);
-});
-hang.addEventListener("pointermove",e=>{
- if(!drag)return;const dx=e.clientX-startX,dy=e.clientY-startY;moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));
- const now=performance.now(),dt=Math.max(8,now-lastAt);
+    const now=performance.now(),dt=Math.max(8,now-lastAt);
  const targetX=clamp(dx*.52,-112,112),targetY=clamp(dy*.52,-55,145);
  x+=(targetX-x)*.32;y+=(targetY-y)*.32;angle=clamp(dx*.17,-36,36);
- const instantX=(e.clientX-lastX)/dt,instantY=(e.clientY-lastY)/dt;
- vx=clamp(instantX*5,-3.2,3.2);vy=clamp(instantY*5,-3.2,3.2);va=clamp(vx*.22,-1,1);
- lastX=e.clientX;lastY=e.clientY;lastAt=now;renderCard();
+ vx=clamp((event.clientX-lastX)/dt*5,-3.2,3.2);vy=clamp((event.clientY-lastY)/dt*5,-3.2,3.2);va=clamp(vx*.22,-1,1);
+ lastX=event.clientX;lastY=event.clientY;lastAt=now;renderCard();
 });
-function releaseCard(){if(!drag)return;drag=false;if(moved<9&&performance.now()-downAt<320)card.classList.toggle("flipped");vx=clamp(vx*.65,-2.8,2.8);vy=clamp(vy*.65,-2.8,2.8);va=clamp(va*.65,-.8,.8);if(!frame)frame=requestAnimationFrame(tick)}
-hang.addEventListener("pointerup",releaseCard);hang.addEventListener("pointercancel",releaseCard);renderCard();frame=requestAnimationFrame(tick);
+function releaseCard(){
+ if(!drag)return;drag=false;
+ if(moved<9&&performance.now()-downAt<320)card.classList.toggle("flipped");
+ vx=clamp(vx*.65,-2.8,2.8);vy=clamp(vy*.65,-2.8,2.8);va=clamp(va*.65,-.8,.8);
+ if(!frame)frame=requestAnimationFrame(tick);
+}
+hang.addEventListener("pointerup",releaseCard);hang.addEventListener("pointercancel",releaseCard);
+renderCard();frame=requestAnimationFrame(tick);
 
-/* UI */
-const words=["Junior Developer","Creative Web Explorer","Learning JavaScript","Digital Product Builder"];let wi=0,ci=0,del=false;
-function typeLoop(){const el=$("typing"),word=words[wi];el.textContent=word.slice(0,ci)+(del?"":" |");if(!del){ci++;if(ci>word.length){del=true;setTimeout(typeLoop,1100);return}}else{ci--;if(ci<=0){del=false;wi=(wi+1)%words.length}}setTimeout(typeLoop,del?42:85)}typeLoop();
+/* Typing text */
+const words=["Junior Developer","Creative Web Explorer","Learning JavaScript","Digital Product Builder"];
+let wi=0,ci=0,del=false;
+function typeLoop(){
+ const element=$("typing"),word=words[wi];element.textContent=word.slice(0,ci)+(del?"":" |");
+ if(!del){ci++;if(ci>word.length){del=true;setTimeout(typeLoop,1100);return;}}
+ else{ci--;if(ci<=0){del=false;wi=(wi+1)%words.length;}}
+ setTimeout(typeLoop,del?42:85);
+}
+typeLoop();
+
+/* Mobile menu + tabs */
 $("menuBtn").addEventListener("click",()=>$("mobileMenu").classList.toggle("open"));
-document.querySelectorAll("#mobileMenu a").forEach(a=>a.addEventListener("click",()=>$("mobileMenu").classList.remove("open")));
-document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{
- document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t===btn));
- $("works").hidden=btn.dataset.tab!=="works";$("stack").hidden=btn.dataset.tab!=="stack";
+document.querySelectorAll("#mobileMenu a").forEach(link=>link.addEventListener("click",()=>$("mobileMenu").classList.remove("open")));
+document.querySelectorAll(".tab").forEach(button=>button.addEventListener("click",()=>{
+ const showProjects=button.dataset.tab==="works";
+ $("works").hidden=!showProjects;
+ $("stack").hidden=showProjects;
+ $("projectsTab").classList.toggle("active",showProjects);
+ $("stackTab").classList.toggle("active",!showProjects);
+ $("projectsTab").setAttribute("aria-selected",String(showProjects));
+ $("stackTab").setAttribute("aria-selected",String(!showProjects));
 }));
-$("contactForm").addEventListener("submit",e=>{e.preventDefault();const n=$("contactName").value.trim(),em=$("contactEmail").value.trim(),m=$("contactMessage").value.trim();const url="https://wa.me/6283879195047?text="+encodeURIComponent(`Halo Daffa! Saya ${n} (${em}).\n\n${m}`);window.open(url,"_blank","noopener")});
-const canvas=$("stars"),ctx=canvas.getContext("2d");let stars=[],W=0,H=0;
-function resizeStars(){W=canvas.width=innerWidth;H=canvas.height=innerHeight;stars=Array.from({length:Math.min(110,Math.floor(W/8))},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.2+.25,s:Math.random()*.32+.08,a:Math.random()*.6+.15}))}
-function drawStars(){ctx.clearRect(0,0,W,H);for(const s of stars){s.y+=s.s;if(s.y>H){s.y=0;s.x=Math.random()*W}ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle=`rgba(210,225,255,${s.a})`;ctx.fill()}requestAnimationFrame(drawStars)}
-resizeStars();addEventListener("resize",resizeStars);drawStars();
-const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.08});
-document.querySelectorAll(".section,.project-card,.edu-card,.stat-card,.portfolio-card,.music-card").forEach(el=>{el.classList.add("reveal");observer.observe(el)});
+
+/* Contact form opens WhatsApp with prepared message. */
+$("contactForm").addEventListener("submit",event=>{
+ event.preventDefault();
+ const name=$("contactName").value.trim(),email=$("contactEmail").value.trim(),message=$("contactMessage").value.trim();
+ const url="https://wa.me/6283879195047?text="+encodeURIComponent(`Halo Daffa! Saya ${name} (${email}).\n\n${message}`);
+ window.open(url,"_blank","noopener");
+});
+
+/* Background particles and occasional shooting stars. */
+const canvas=$("stars"),ctx=canvas.getContext("2d");let particles=[],shooters=[],W=0,H=0,dpr=1;
+function resizeCanvas(){
+ dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;
+ canvas.width=Math.floor(W*dpr);canvas.height=Math.floor(H*dpr);canvas.style.width=W+"px";canvas.style.height=H+"px";ctx.setTransform(dpr,0,0,dpr,0,0);
+ particles=Array.from({length:Math.min(145,Math.floor(W/6))},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.35+.25,vy:Math.random()*.24+.045,vx:(Math.random()-.5)*.13,a:Math.random()*.55+.15,phase:Math.random()*6}));
+}
+function addShooter(){
+ if(shooters.length<2&&Math.random()<.012)shooters.push({x:Math.random()*W*.8+W*.1,y:Math.random()*H*.42,vx:-(Math.random()*5+4),vy:Math.random()*2+2,len:Math.random()*95+65,life:1});
+}
+function drawSpace(){
+ ctx.clearRect(0,0,W,H);
+ for(const p of particles){
+  p.y+=p.vy;p.x+=p.vx;p.phase+=.025;
+  if(p.y>H+4){p.y=-4;p.x=Math.random()*W;}if(p.x<-4)p.x=W+4;if(p.x>W+4)p.x=-4;
+  const alpha=p.a*(.68+.32*Math.sin(p.phase));
+  ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=`rgba(205,224,255,${alpha})`;ctx.fill();
+ }
+ addShooter();
+ shooters=shooters.filter(s=>s.life>0&&s.x>-s.len&&s.y<H+s.len);
+ for(const s of shooters){
+  const gradient=ctx.createLinearGradient(s.x,s.y,s.x-s.vx/Math.abs(s.vx)*s.len,s.y-s.len*.28);
+  gradient.addColorStop(0,"rgba(210,230,255,.9)");gradient.addColorStop(1,"rgba(130,165,255,0)");
+  ctx.strokeStyle=gradient;ctx.lineWidth=1.6;ctx.beginPath();ctx.moveTo(s.x,s.y);ctx.lineTo(s.x-s.len,s.y-s.len*.28);ctx.stroke();
+  s.x+=s.vx;s.y+=s.vy;s.life-=.012;
+ }
+ requestAnimationFrame(drawSpace);
+}
+resizeCanvas();addEventListener("resize",resizeCanvas);drawSpace();
+
+/* Reveal in both directions: elements can animate again when scrolling back. */
+const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+ if(entry.isIntersecting)entry.target.classList.add("visible");
+ else entry.target.classList.remove("visible");
+}),{threshold:.08,rootMargin:"0px 0px -35px 0px"});
+document.querySelectorAll(".section,.project-card,.edu-card,.stat-card,.portfolio-card,.music-card,.about-copy,.about-photo,.contact-card,.comment-card").forEach(element=>{
+ element.classList.add("reveal");revealObserver.observe(element);
+});
+
+/* Active navigation link follows the visible section. */
+const sectionObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+ if(entry.isIntersecting){
+  document.querySelectorAll(".navlinks a").forEach(link=>link.classList.toggle("active",link.getAttribute("href")==="#"+entry.target.id));
+ }
+}),{rootMargin:"-35% 0px -55% 0px"});
+document.querySelectorAll("main section[id]").forEach(section=>sectionObserver.observe(section));
+
+/* Loading screen: progress reaches 100% before revealing the portfolio. */
+let progress=0;
+const loaderTimer=setInterval(()=>{
+ progress=Math.min(100,progress+Math.floor(Math.random()*5)+1);
+ $("loaderFill").style.width=progress+"%";$("loaderPercent").textContent=progress+"%";
+ if(progress>=100){
+  clearInterval(loaderTimer);
+  setTimeout(()=>{$("loader").classList.add("done");$("site").classList.add("ready");document.body.classList.remove("loading");},280);
+ }
+},55);
 </script>
 </body>
 </html>
-
