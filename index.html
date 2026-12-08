@@ -1004,6 +1004,11 @@ footer b{font-size:19px;font-weight:900;color:white}
 
 <!-- THREE.JS -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js" defer></script>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+ 
 <script>
 document.addEventListener("DOMContentLoaded",()=>{
 
@@ -2000,28 +2005,80 @@ document.getElementById("contactForm").addEventListener("submit",event=>{
 });
 
 /* ==========================================
-   10. SCROLL REVEAL + YEAR
+   10. GSAP SCROLL REVEAL + YEAR
 ========================================== */
 
-document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("year").textContent = new Date().getFullYear();
 
-if("IntersectionObserver" in window){
- const observer=new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{
-   if(entry.isIntersecting){
-    entry.target.classList.add("visible");
-    observer.unobserve(entry.target);
-   }
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+
+  document.querySelectorAll(".reveal").forEach(element => {
+    element.classList.add("visible");
   });
- },{threshold:.08});
 
- document.querySelectorAll(".reveal").forEach(element=>{
-  observer.observe(element);
- });
-}else{
- document.querySelectorAll(".reveal").forEach(element=>{
-  element.classList.add("visible");
- });
+} else if (window.gsap && window.ScrollTrigger) {
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  // HERO
+  gsap.from(".hero-copy", {
+    opacity: 0,
+    y: 35,
+    duration: 1,
+    ease: "power3.out",
+    delay: 0.15
+  });
+
+  gsap.from(".card-stage", {
+    opacity: 0,
+    x: 35,
+    scale: 0.96,
+    duration: 1.2,
+    ease: "power3.out",
+    delay: 0.25
+  });
+
+  gsap.from(".nav", {
+    opacity: 0,
+    y: -25,
+    duration: 0.8,
+    ease: "power3.out",
+    delay: 0.1
+  });
+
+  // SCROLL REVEAL
+  gsap.utils.toArray(".reveal").forEach(element => {
+
+    gsap.fromTo(element,
+      {
+        autoAlpha: 0,
+        y: 35
+      },
+      {
+        autoAlpha: 1,
+        y: 0,
+        duration: 0.9,
+        ease: "power3.out",
+        scrollTrigger: {
+          trigger: element,
+          start: "top 88%",
+          once: true
+        }
+      }
+    );
+
+  });
+
+  window.addEventListener("load", () => {
+    ScrollTrigger.refresh();
+  });
+
+} else {
+
+  document.querySelectorAll(".reveal").forEach(element => {
+    element.classList.add("visible");
+  });
+
 }
 
 });
