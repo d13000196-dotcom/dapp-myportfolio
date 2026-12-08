@@ -10,10 +10,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#172642;--bg2:#203657;--glass:rgba(255,255,255,.105);--glass2:rgba(255,255,255,.15);--line:rgba(226,239,255,.2);--text:#f5f8ff;--muted:#c1cee2;--blue:#9bbaff;--cyan:#85e9ed;--violet:#c0a9ff;--shadow:0 22px 65px rgba(5,16,39,.2);--radius:23px}
+:root{
+ --bg:#172642;--bg2:#203657;--glass:rgba(255,255,255,.105);--glass2:rgba(255,255,255,.15);
+ --line:rgba(226,239,255,.2);--text:#f5f8ff;--muted:#c1cee2;--blue:#9bbaff;--cyan:#85e9ed;
+ --violet:#c0a9ff;--shadow:0 22px 65px rgba(5,16,39,.2);--radius:23px;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-padding-top:100px}
-body{background:radial-gradient(ellipse at 12% 8%,#496b9b 0,transparent 38%),radial-gradient(ellipse at 88% 34%,#574b8b 0,transparent 34%),linear-gradient(140deg,#1b2e4c,#263e61 52%,#1a2d4a);color:var(--text);font-family:"Roboto Condensed",sans-serif;overflow-x:hidden;line-height:1.6}
+body{
+ background:radial-gradient(ellipse at 12% 8%,#496b9b 0,transparent 38%),radial-gradient(ellipse at 88% 34%,#574b8b 0,transparent 34%),linear-gradient(140deg,#1b2e4c,#263e61 52%,#1a2d4a);
+ color:var(--text);font-family:"Roboto Condensed",sans-serif;overflow-x:hidden;line-height:1.6;
+}
 [hidden]{display:none!important}
 button,input,textarea{font:inherit}
 button,a{-webkit-tap-highlight-color:transparent}
@@ -178,7 +185,8 @@ h1{font-size:clamp(43px,6vw,70px);line-height:1.02;letter-spacing:-2.5px;font-we
 .contact-link small{font-size:10px;color:#d0dced}
 footer{text-align:center;color:#d0dced;padding:35px 0 45px;font-size:12px}
 footer b{font-size:19px;font-weight:900;color:white}
-.reveal{opacity:0;transform:translateY(22px)}
+/* FIX BLANK: JANGAN PERNAH opacity:0 DI CSS. Biar kalo GSAP gagal pun web tetep muncul */
+.reveal{opacity:1;transform:none}
 .reveal.visible{opacity:1;transform:none}
 @media(max-width:900px){.navlinks{gap:12px;font-size:12px}.hero{grid-template-columns:1fr;text-align:center;padding-top:125px}.hero-copy{max-width:680px;margin:auto}.hero-desc{margin-left:auto;margin-right:auto}.hero-buttons{justify-content:center}.card-stage{height:540px}.about-grid{grid-template-columns:250px 1fr}}
 @media(max-width:760px){.navlinks{display:none}#menuBtn{display:grid}.hero{padding-top:115px;min-height:auto}.card-stage{height:500px}.about-grid,.music-card{grid-template-columns:1fr}.about-photo{width:min(280px,100%);height:320px;margin:auto}.grid-2,.portfolio-grid{grid-template-columns:1fr}.tech-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.music-card h2{font-size:31px}.spotify{height:330px}.section{padding:55px 0}.form-row{grid-template-columns:1fr}}
@@ -203,11 +211,13 @@ footer b{font-size:19px;font-weight:900;color:white}
 <section class="section reveal" id="contact"><div class="contact-card glass"><div class="kicker">Get in touch</div><h2>Let's connect.</h2><p>Ada yang mau didiskusikan? Isi form ini untuk membuka WhatsApp dengan pesan yang sudah disiapkan.</p><form id="contactForm"><div class="form-row"><div class="field"><label for="contactName">Nama</label><input id="contactName" required placeholder="Nama kamu"></div><div class="field"><label for="contactEmail">Email</label><input id="contactEmail" type="email" required placeholder="email@example.com"></div></div><div class="field"><label for="contactMessage">Pesan</label><textarea id="contactMessage" required placeholder="Tulis pesan..."></textarea></div><button class="btn primary" type="submit">Kirim via WhatsApp ↗</button></form><div class="contact-links"><a class="contact-link" href="https://instagram.com/dappaksec1337" target="_blank" rel="noopener"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span><span><b>Instagram</b><small>@dappaksec1337</small></span></a><a class="contact-link" href="https://tiktok.com/@dappak_md" target="_blank" rel="noopener"><span class="symbol"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 8.2a7.1 7.1 0 0 1-4.4-1.5v7.1a5.6 5.6 0 1 1-5.6-5.6c.4 0 .8 0 1.2.1v3.1a2.5 2.5 0 1 0 1.4 2.3V2.5h3.1c.2 2.2 1.8 4 4.3 4.3z"/></svg></span><span><b>TikTok</b><small>@dappak_md</small></span></a><a class="contact-link" href="https://wa.me/6283879195047" target="_blank" rel="noopener"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/><path d="M9 8.5c.5 2.5 2 4 4.5 5l1.2-1.2 2 1c-.3 1.5-1.3 2.2-2.8 2-3.8-.6-6.5-3.3-7-7-.2-1.5.5-2.5 2-2.8l1 2z"/></svg></span><span><b>WhatsApp</b><small>Chat directly</small></span></a><a class="contact-link" href="mailto:d13000196@gmail.com"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span><span><b>Email</b><small>d13000196@gmail.com</small></span></a></div></div></section>
 </main>
 <footer><div class="container"><b>DappakDev.</b><p>© <span id="year"></span> DAFFA ANDHIKA P. Build with curiosity.</p></div></footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
 document.addEventListener("DOMContentLoaded",()=>{
+/* SAFETY: kalo ada error di tengah, web tetep dipaksa muncul setelah 2.5 detik */
+setTimeout(()=>{document.querySelectorAll(".reveal").forEach(el=>{el.style.opacity="1";el.style.visibility="visible";el.style.transform="none"});document.querySelectorAll(".hero-copy,.card-stage,.nav").forEach(el=>{el.style.opacity="1";el.style.visibility="visible";el.style.transform="none"})},2500);
 const loader=document.getElementById("loader");const loadNumber=document.getElementById("loadNumber");const loadBar=document.getElementById("loadBar");const loadStatus=document.getElementById("loadStatus");
 const loadingStages=[[0,"Initializing experience..."],[10,"Preparing interface..."],[25,"Loading visual elements..."],[45,"Building 3D environment..."],[65,"Preparing portfolio..."],[85,"Finishing animations..."],[100,"Welcome to DappakDev!"]];
 let loadingProgress=0;
@@ -269,13 +279,22 @@ renderComments();
 document.getElementById("commentForm").addEventListener("submit",e=>{e.preventDefault();const n=document.getElementById("commentName").value.trim();const b=document.getElementById("commentBody").value.trim();const s=document.getElementById("commentStatus");if(n.length<2||b.length<2){s.textContent="Nama dan komentar minimal 2 karakter.";return}comments.push({id:Date.now(),name:n,body:b,likes:0,liked:false});renderComments();e.target.reset();s.textContent="Komentar berhasil ditambahkan untuk sesi ini."});
 document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDefault();const n=document.getElementById("contactName").value.trim();const em=document.getElementById("contactEmail").value.trim();const msg=document.getElementById("contactMessage").value.trim();const url="https://wa.me/6283879195047?text="+encodeURIComponent(`Halo Daffa! Saya ${n} (${em}).\n\n${msg}`);window.open(url,"_blank","noopener")});
 document.getElementById("year").textContent=new Date().getFullYear();
-if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){document.querySelectorAll(".reveal").forEach(el=>el.classList.add("visible"))}
-else if(window.gsap&&window.ScrollTrigger){
-gsap.registerPlugin(ScrollTrigger);gsap.defaults({overwrite:"auto"});gsap.set(".reveal",{clearProps:"transition"});
-const tl=gsap.timeline({delay:1.1});tl.from(".nav",{opacity:0,y:-20,duration:.7,ease:"power3.out",clearProps:"all"},0).from(".hero-copy",{opacity:0,y:30,duration:.9,ease:"power3.out",clearProps:"transform,opacity"},.1).from(".card-stage",{opacity:0,x:30,scale:.97,duration:1,ease:"power3.out",clearProps:"transform,opacity"},.2);
-gsap.utils.toArray(".reveal").forEach(el=>{gsap.fromTo(el,{autoAlpha:0,y:28},{autoAlpha:1,y:0,duration:.85,ease:"power3.out",clearProps:"all",immediateRender:false,scrollTrigger:{trigger:el,start:"top 90%",once:true}})});
-const r=()=>{if(window.ScrollTrigger)ScrollTrigger.refresh()};window.addEventListener("load",r);document.querySelectorAll("img").forEach(img=>{if(!img.complete)img.addEventListener("load",r)});
-}else{document.querySelectorAll(".reveal").forEach(el=>el.classList.add("visible"))}
+/* GSAP - AMAN: kalo GSAP gagal, web tetep muncul karena reveal udah opacity:1 di CSS */
+try{
+if(window.gsap&&window.ScrollTrigger&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+gsap.registerPlugin(ScrollTrigger);gsap.defaults({overwrite:"auto"});
+const tl=gsap.timeline({delay:1.0});
+tl.from(".nav",{opacity:0,y:-20,duration:.7,ease:"power3.out",clearProps:"all"},0)
+.from(".hero-copy",{opacity:0,y:30,duration:.9,ease:"power3.out",clearProps:"all"},.1)
+.from(".card-stage",{opacity:0,x:30,scale:.97,duration:1,ease:"power3.out",clearProps:"all"},.2);
+gsap.utils.toArray(".reveal").forEach(el=>{
+gsap.fromTo(el,{autoAlpha:0,y:28},{autoAlpha:1,y:0,duration:.85,ease:"power3.out",clearProps:"all",immediateRender:false,scrollTrigger:{trigger:el,start:"top 92%",once:true,onEnter:()=>{el.style.opacity="1"}}});
+});
+const rf=()=>{if(window.ScrollTrigger)ScrollTrigger.refresh()};
+window.addEventListener("load",rf);
+document.querySelectorAll("img").forEach(img=>{if(!img.complete)img.addEventListener("load",rf)});
+}
+}catch(e){console.warn(e);document.querySelectorAll(".reveal").forEach(el=>{el.style.opacity="1";el.style.transform="none"})}
 });
 </script>
 </body>
